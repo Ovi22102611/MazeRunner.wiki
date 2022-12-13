@@ -1,11 +1,11 @@
-# Crab Game Requirements
-* Student Name 1
-* Student Name 2
+# MazeRunner Requirements
+* Ovi STUDENT ID
+
 ## Description
-In this game the crab is moved around by the player in order to eat as all the worms whilst at the same time avoiding being eaten by the lobster.
+In this game the mouse must eat the cheese and escape the cats. 
 
 ## User Requirements
-1. The user can move the crab around in four directions.
+1. The user can move the mouse around in four directions.
 2. There are many worms waiting to be eaten.
 3. If the crab collides with a worm the worm is eaten and the players score increases.
 4. As the crab moves around their energy level decreases.  If it reaches less than 5% the crab dies.
